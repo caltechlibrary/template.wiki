@@ -10,4 +10,4 @@ As near as I can figure out, the difference lies in the extra paragraph added at
 
 > If a contributor engages in harassing behaviour, the project organizers may take any action they deem appropriate, including warning the offender or expelling them from online forums, online project resources, face-to-face meetings, or any other project-related activity or resource.  [...] If you are being harassed, notice that someone else is being harassed, or have any other concerns, please contact a member of the project team immediately. 
 
-This seems like a good thing to say these things.
+It seems reasonable and useful to spell out these things, even at the cost of not getting a green checkmark.
