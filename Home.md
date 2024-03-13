@@ -11,8 +11,3 @@ Tips for maintaining your repository
 ------------------------------------
 
 * When you make new releases, write a summary of the changes in `CHANGES.md`, and update `codemeta.json`.
-
-Miscellaneous notes
--------------------
-
-* [Lack of green checkmark for code of conduct](https://github.com/caltechlibrary/template/wiki/Lack-of-green-checkmark-for-code-of-conduct)
