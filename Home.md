@@ -4,8 +4,9 @@ Create a new repository using the template
 1. Please follow the steps in [this GitHub page](https://help.github.com/en/articles/creating-a-repository-from-a-template) to create a new GitHub repository from this template repository.
 1. Modify the `README.md` file as needed for your project.
 1. Delete the original `codemeta.json`, copy `codemeta-TEMPLATE.json` to `codemeta.json`, and fill out as needed.
-1. Change the URL for the issue tracker in `CONTRIBUTING.md` to point to your repo's issue tracker.
-1. Change the URL for the issue tracker in `SUPPORT.md` to point to your repo's issue tracker.
+1. Change the URL for the issue tracker in the file `.github/SECURITY.md` to point to your repo's issue tracker.
+1. Change the URL for the issue tracker in the file `CONTRIBUTING.md` to point to your repo's issue tracker.
+1. Change the URL for the issue tracker in the file `SUPPORT.md` to point to your repo's issue tracker.
 1. If the repo will not use Python, remove the file `INSTALL-Python3.md`.
 1. If the repo will not involve Elasticsearch, remove the file `INSTALL-Elasticsearch.md`.
 1. Go to the _Settings_ tab for the repository, select _Community Standards_ from the left-hand sidebar, and click the **Enable** button for "Repository admins accept content reports".
